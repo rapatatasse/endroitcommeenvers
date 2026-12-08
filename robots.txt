@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.endroit-comme-envers.com/sitemap.xml
+Sitemap: https://www.endroit-comme-envers.fr/sitemap.xml
